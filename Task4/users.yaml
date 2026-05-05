@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: security-specialist
+  namespace: propdevelopment
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: devops-specialist
+  namespace: propdevelopment
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: developer
+  namespace: propdevelopment
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: ops-specialist
+  namespace: propdevelopment

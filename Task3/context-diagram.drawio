@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="24.8.0" type="device">
+  <diagram name="C4 Context — Smart Home" id="context-smart-home-v2">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="C4 Context Diagram — Интеграция «Умный дом» в PropDevelopment" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="20" width="1250" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="leg1" value="Существующий компонент" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;strokeColor=#736782;fontColor=#ffffff;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="20" y="60" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="leg2" value="Новый компонент" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d79b00;strokeColor=#a46c00;fontColor=#ffffff;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="210" y="60" width="160" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- ===== ACTOR ===== -->
+        <mxCell id="owner" value="Собственник&#xa;[Пользователь]&#xa;&#xa;Владелец квартиры, приобретённой&#xa;у PropDevelopment." style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="480" width="160" height="160" as="geometry" />
+        </mxCell>
+
+        <!-- ===== PROPDEVELOPMENT BOUNDARY ===== -->
+        <object placeholders="1" c4Name="PropDevelopment" c4Type="SystemScopeBoundary" c4Application="Software System" label="&lt;b&gt;PropDevelopment&lt;/b&gt;&lt;br&gt;[Software System]" id="boundary">
+          <mxCell style="rounded=1;fontSize=13;whiteSpace=wrap;html=1;dashed=1;arcSize=5;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;spacingTop=0;spacing=10;dashPattern=8 4;" vertex="1" parent="1">
+            <mxGeometry x="290" y="100" width="820" height="800" as="geometry" />
+          </mxCell>
+        </object>
+
+        <!-- PropDevelopment internal label -->
+        <mxCell id="pd-desc" value="IT-системы компании: витрина продаж, мобильное приложение&#xa;собственников, ЖКУ-сервисы, CRM, финансы, аналитика" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=11;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="310" y="580" width="780" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ===== EXISTING EXTERNAL SYSTEMS ===== -->
+        <object placeholders="1" c4Name="Поставщик ресурсов ЖКХ" c4Type="Software System" c4Description="Предоставляет данные о начислениях и задолженностях по ЖКУ" label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Поставщик ресурсов ЖКХ&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Software System]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;Предоставляет данные о начислениях&lt;br&gt;и задолженностях по ЖКУ&lt;/font&gt;&lt;/div&gt;" id="jku-supplier">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;strokeColor=#736782;fontColor=#ffffff;fontSize=11;" vertex="1" parent="1">
+            <mxGeometry x="1190" y="200" width="220" height="120" as="geometry" />
+          </mxCell>
+        </object>
+
+        <object placeholders="1" c4Name="Платёжная система" c4Type="Software System" c4Description="Провайдер онлайн-платежей за ЖКУ и сделки" label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Платёжная система&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Software System]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;Провайдер онлайн-платежей&lt;br&gt;за ЖКУ и сделки&lt;/font&gt;&lt;/div&gt;" id="payment">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;strokeColor=#736782;fontColor=#ffffff;fontSize=11;" vertex="1" parent="1">
+            <mxGeometry x="1190" y="380" width="220" height="120" as="geometry" />
+          </mxCell>
+        </object>
+
+        <object placeholders="1" c4Name="Госорганы / СМЭВ" c4Type="Software System" c4Description="Системы государственной регистрации для проведения онлайн-сделок с недвижимостью" label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Госорганы / СМЭВ&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Software System]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;Государственная регистрация&lt;br&gt;онлайн-сделок с недвижимостью&lt;/font&gt;&lt;/div&gt;" id="gov">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;strokeColor=#736782;fontColor=#ffffff;fontSize=11;" vertex="1" parent="1">
+            <mxGeometry x="1190" y="560" width="220" height="120" as="geometry" />
+          </mxCell>
+        </object>
+
+        <!-- ===== NEW EXTERNAL SYSTEM ===== -->
+        <object placeholders="1" c4Name="Платформа «Умный дом»" c4Type="Software System" c4Description="НОВЫЙ ПАРТНЁР. Предоставляет API для управления умными устройствами: домофон (биометрия), шлагбаум (распознавание госномеров)" label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Платформа «Умный дом»&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Software System — НОВЫЙ ПАРТНЁР]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;API управления умными устройствами:&lt;br&gt;домофон (биометрия),&lt;br&gt;шлагбаум (госномера)&lt;/font&gt;&lt;/div&gt;" id="smart-platform">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d79b00;strokeColor=#a46c00;fontColor=#ffffff;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+            <mxGeometry x="1190" y="740" width="220" height="140" as="geometry" />
+          </mxCell>
+        </object>
+
+        <!-- ===== ARROWS ===== -->
+
+        <!-- Собственник -> PropDevelopment -->
+        <mxCell id="e-owner-pd" value="Управляет умным домом, оплачивает ЖКУ,&#xa;просматривает недвижимость [HTTPS]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;fontSize=10;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" source="owner" target="boundary" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- PropDevelopment -> Поставщик ЖКУ -->
+        <mxCell id="e-pd-jku" value="Данные о начислениях ЖКУ [REST/SOAP]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;fontSize=10;" edge="1" source="boundary" target="jku-supplier" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- PropDevelopment -> Платёжная -->
+        <mxCell id="e-pd-pay" value="Проведение платежей [REST/HTTPS]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;fontSize=10;" edge="1" source="boundary" target="payment" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- PropDevelopment -> Госорганы -->
+        <mxCell id="e-pd-gov" value="Регистрация сделок [СМЭВ/SOAP]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;fontSize=10;" edge="1" source="boundary" target="gov" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- PropDevelopment -> Умный дом (NEW) -->
+        <mxCell id="e-pd-smart" value="Управление устройствами&#xa;[REST/HTTPS + mTLS]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;fontSize=10;strokeColor=#d79b00;fontColor=#d79b00;fontStyle=1;" edge="1" source="boundary" target="smart-platform" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
